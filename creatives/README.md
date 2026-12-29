@@ -1,0 +1,1 @@
+Editable SVG social-media creative for the fictional AURELIA E1 campaign. Open in a browser or vector editor. It is an original concept asset; replace with approved assets for any real campaign.\n
